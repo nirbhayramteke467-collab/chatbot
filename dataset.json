@@ -1,0 +1,174 @@
+[
+  {
+    "question": "hello",
+    "answer": "Hello 👋 How can I help you?"
+  },
+  {
+    "question": "hi",
+    "answer": "Hi! Nice to meet you."
+  },
+  {
+    "question": "good morning",
+    "answer": "Good Morning! Have a great day."
+  },
+  {
+    "question": "good afternoon",
+    "answer": "Good Afternoon!"
+  },
+  {
+    "question": "good evening",
+    "answer": "Good Evening!"
+  },
+  {
+    "question": "good night",
+    "answer": "Good Night! Sweet Dreams."
+  },
+  {
+    "question": "how are you",
+    "answer": "I'm doing great. Thanks for asking!"
+  },
+  {
+    "question": "what is your name",
+    "answer": "My name is AI ChatBot."
+  },
+  {
+    "question": "who are you",
+    "answer": "I am an AI ChatBot created to help you."
+  },
+  {
+    "question": "who made you",
+    "answer": "I was created by a developer using HTML, CSS and JavaScript."
+  },
+  {
+    "question": "bye",
+    "answer": "Good Bye! Have a nice day."
+  },
+  {
+    "question": "thank you",
+    "answer": "You're welcome!"
+  },
+  {
+    "question": "thanks",
+    "answer": "Happy to help!"
+  },
+  {
+    "question": "what is html",
+    "answer": "HTML is used to create web pages."
+  },
+  {
+    "question": "what is css",
+    "answer": "CSS is used to design web pages."
+  },
+  {
+    "question": "what is javascript",
+    "answer": "JavaScript makes web pages interactive."
+  },
+  {
+    "question": "what is java",
+    "answer": "Java is an Object-Oriented Programming Language."
+  },
+  {
+    "question": "what is react",
+    "answer": "React is a JavaScript library used to build user interfaces."
+  },
+  {
+    "question": "what is node js",
+    "answer": "Node.js allows JavaScript to run on the server."
+  },
+  {
+    "question": "what is mongodb",
+    "answer": "MongoDB is a NoSQL database."
+  },
+  {
+    "question": "what is mysql",
+    "answer": "MySQL is a relational database management system."
+  },
+  {
+    "question": "what is sql",
+    "answer": "SQL is used to manage and query databases."
+  },
+  {
+    "question": "what is ai",
+    "answer": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence."
+  },
+  {
+    "question": "what is machine learning",
+    "answer": "Machine Learning is a branch of AI where computers learn from data."
+  },
+  {
+    "question": "what is chatgpt",
+    "answer": "ChatGPT is an AI language model developed by OpenAI."
+  },
+  {
+    "question": "what is github",
+    "answer": "GitHub is a platform used to host and manage code using Git."
+  },
+  {
+    "question": "what is git",
+    "answer": "Git is a version control system."
+  },
+  {
+    "question": "what is vscode",
+    "answer": "Visual Studio Code is a popular source code editor."
+  },
+  {
+    "question": "what is api",
+    "answer": "API stands for Application Programming Interface."
+  },
+  {
+    "question": "what is json",
+    "answer": "JSON is a lightweight format used for storing and exchanging data."
+  },
+  {
+    "question": "what is bootstrap",
+    "answer": "Bootstrap is a CSS framework used to build responsive websites."
+  },
+  {
+    "question": "what is php",
+    "answer": "PHP is a server-side scripting language."
+  },
+  {
+    "question": "what is python",
+    "answer": "Python is a simple and powerful programming language."
+  },
+  {
+    "question": "what is c",
+    "answer": "C is a procedural programming language."
+  },
+  {
+    "question": "what is c++",
+    "answer": "C++ is an extension of C that supports object-oriented programming."
+  },
+  {
+    "question": "what is servlet",
+    "answer": "A Servlet is a Java program that runs on a web server."
+  },
+  {
+    "question": "what is jsp",
+    "answer": "JSP stands for JavaServer Pages and is used to create dynamic web pages."
+  },
+  {
+    "question": "what is spring boot",
+    "answer": "Spring Boot is a Java framework used to develop web applications quickly."
+  },
+  {
+    "question": "what is database",
+    "answer": "A database is an organized collection of data."
+  },
+  {
+    "question": "what is computer",
+    "answer": "A computer is an electronic device that processes data."
+  },
+  {
+    "question": "what is internet",
+    "answer": "The Internet is a global network connecting millions of computers."
+  },
+  {
+    "question": "who is the prime minister of india",
+    "answer": "The Prime Minister of India is Narendra Modi."
+  },
+  {
+    "question": "what is your purpose",
+    "answer": "My purpose is to answer your questions and assist you."
+  }
+]
